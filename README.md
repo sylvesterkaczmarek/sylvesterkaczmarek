@@ -19,7 +19,7 @@ I build safe, secure, and reliable AI and autonomous systems for critical enviro
 
 Engineering contributions merged into projects maintained by **NASA**, **OpenAI**, **Google DeepMind**, **Google Research**, **CISA**, **Microsoft**, **NVIDIA**, **GCHQ**, and **The Alan Turing Institute**, spanning agent runtime safety, sandboxing, tracing integrity, multi-agent systems, robotics, and scientific ML infrastructure.
 
-As an **Arm Ambassador**, I have published original research on **SME2-accelerated satellite signal acquisition**, combining custom vector kernels, experimental validation, and reproducible performance benchmarks. This research was featured among Arm's [top Arm-based innovations of November 2026](https://newsroom.arm.com/blog/top-arm-based-innovations-in-november-2026).
+As an **Arm Ambassador**, I have published original research on **SME2-accelerated satellite signal acquisition**, combining custom vector kernels, experimental validation, and reproducible performance benchmarks. This research was featured among Arm's [top Arm-based innovations](https://newsroom.arm.com/blog/top-arm-based-innovations-in-november-2026).
 
 <!-- merged-contributions:start -->
 **1002 merged upstream PRs across 143 repositories · 1,477 distinct upstream PRs reviewed**
