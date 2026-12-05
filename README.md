@@ -19,7 +19,7 @@ I build safe, secure, and reliable AI and autonomous systems for critical enviro
 
 Engineering contributions merged into projects maintained by **NASA**, **OpenAI**, **Google DeepMind**, **Google Research**, **CISA**, **Microsoft**, **NVIDIA**, **GCHQ**, and **The Alan Turing Institute**, spanning agent runtime safety, sandboxing, tracing integrity, multi-agent systems, robotics, and scientific ML infrastructure.
 
-As an **Arm Ambassador**, I have published original research on **SME2-accelerated satellite signal acquisition**, combining custom vector kernels, experimental validation, and reproducible performance benchmarks. This research was featured among Arm's [top Arm-based innovations](https://newsroom.arm.com/blog/top-arm-based-innovations-in-november-2026).
+As an **Arm Ambassador**, I have published original research on [**satellite signal acquisition accelerated by Arm SME2**](https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/accelerating-digital-signal-processing-with-arm-sme2-for-satellite-signal-acquisition), demonstrating over **2× performance gains on smartphone-class hardware** through custom vector kernels, experimental validation, and reproducible benchmarks. This research was featured among Arm's [top Arm-based innovations](https://newsroom.arm.com/blog/top-arm-based-innovations-in-november-2026).
 
 <!-- merged-contributions:start -->
 **1002 merged upstream PRs across 143 repositories · 1,477 distinct upstream PRs reviewed**
@@ -35,10 +35,6 @@ As an **Arm Ambassador**, I have published original research on **SME2-accelerat
 [![GCHQ](https://img.shields.io/badge/GCHQ-Contributor-6241A6?labelColor=4B5563&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Asylvesterkaczmarek+org%3Agchq+is%3Amerged)
 [![The Alan Turing Institute](https://img.shields.io/badge/Alan%20Turing%20Institute-Contributor-A22573?labelColor=4B5563&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Asylvesterkaczmarek+org%3Aalan-turing-institute+is%3Amerged)
 [![Arm Ambassador](https://img.shields.io/badge/Arm-Ambassador-0091BD?labelColor=4B5563&logo=arm&logoColor=white)](https://github.com/sylvesterkaczmarek/satcom-fec-trust-lab)
-
-### Selected technical publications
-
-- **[Accelerating digital signal processing with Arm SME2 for satellite signal acquisition](https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/accelerating-digital-signal-processing-with-arm-sme2-for-satellite-signal-acquisition)** (Arm Developer, 2026)
 
 ## Featured
 
